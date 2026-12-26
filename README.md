@@ -2,7 +2,7 @@
 
 [![CI](https://github.com/blackkcold/git-cleanup-skill/actions/workflows/ci.yml/badge.svg)](https://github.com/blackkcold/git-cleanup-skill/actions/workflows/ci.yml)
 [![Release](https://img.shields.io/github/v/release/blackkcold/git-cleanup-skill?display_name=tag&sort=semver)](https://github.com/blackkcold/git-cleanup-skill/releases)
-[![License: MIT](https://img.shields.io/github/license/blackkcold/git-cleanup-skill)](LICENSE)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-blue.svg)](LICENSE)
 [![Platform](https://img.shields.io/badge/platform-macOS%20%7C%20Linux-lightgrey)](#requirements)
 [![Shell](https://img.shields.io/badge/shell-bash-4EAA25?logo=gnubash&logoColor=white)](#requirements)
 [![OpenCode skill](https://img.shields.io/badge/OpenCode-skill-6E56CF)](https://opencode.ai)
@@ -38,10 +38,11 @@ cd git-cleanup-skill
 
 默认安装到 `${OPENCODE_SKILLS_DIR:-$HOME/.config/opencode/skills}/git-cleanup`，可用 `--dest` 指定。安装后重启宿主，让它重新读取 skills 目录。
 
-手动安装只需要三个文件：
+手动安装需要技能文件及许可证：
 
 ```text
 ~/.config/opencode/skills/git-cleanup/
+├── LICENSE
 ├── SKILL.md
 ├── scripts/scan.sh
 └── references/rationale.md
@@ -123,7 +124,7 @@ bash tests/run.sh
 
 ## 许可
 
-[MIT](LICENSE)
+[MITNC-1.0（MIT + NO CLAUDE）](LICENSE)。这是源码公开许可，不是 OSI 认可的开源许可；适用于本仓库当前版本中项目自有内容，不撤销此前版本已授予的许可。第三方内容仍适用其原许可。
 
 ## 安全
 

@@ -24,6 +24,7 @@ done
 
 DEST="$DEST_ROOT/git-cleanup"
 mkdir -p "$DEST/scripts" "$DEST/references"
+cp "$SRC/LICENSE" "$DEST/LICENSE"
 cp "$SRC/SKILL.md" "$DEST/SKILL.md"
 cp "$SRC/scripts/scan.sh" "$DEST/scripts/scan.sh"
 cp "$SRC/references/rationale.md" "$DEST/references/rationale.md"
