@@ -12,6 +12,14 @@
 > Safely clean stale Git branches and worktrees. Every deletion is backed by a
 > content-level proof and a rescue ref; worktrees are confirmed one path at a time.
 
+## When to use this skill / 适用场景
+
+- Safely prune stale local Git branches after a squash merge or cherry-pick without losing unique commits.
+- Reclaim disk space from unused Git worktrees, including ignored build artifacts that a clean `git status` does not show.
+- Review an agent-created repository before handoff: identify `:gone` branches, dangling worktrees and local-only changes before asking the user which items to delete.
+
+从 Agent 或终端开始时，先查看 [SKILL.md](SKILL.md) 和下方只读扫描命令，安装入口见 [安装](#安装)。这个 Agent Skill 的主要示例为 OpenCode（macOS/Linux）；其他兼容宿主须按实际配置目录复制完整技能文件，不能承诺所有 Agent 的自动兼容。根目录 `SKILL.md` 是已有入口，不需要重复维护另一个副本。支持 Agent Skills 的 GitHub CLI 可用 `gh skill preview blackkcold/git-cleanup-skill SKILL.md` 指定非标准目录入口进行只读预览。
+
 ## 为什么
 
 `git status` 干净不等于工作树里没有东西。`.build/`、`release/*.app`、`*.dmg`、本地 `.env` 都被 `.gitignore` 覆盖，`git worktree remove` 删除它们时不提示、也不需要 `--force`。`git branch --merged` 看不见 squash merge；`git cherry` 在空输出、merge 提交、revert 和单提交 squash 四种情况下都会给出错误结论。
