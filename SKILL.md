@@ -1,7 +1,8 @@
 ---
 name: git-cleanup
-description: "Use when 本地分支或工作树堆积需要清理——几十个分支只剩几个还在用、`git worktree list` 一屏放不下、目录已删但仍报 prunable、分支显示 `:gone`、磁盘被 ignored 产物吃满而 `git status` 却是 clean、prune 之后留下一片空目录——或准备交接仓库、做例行仓库卫生、想删分支但怕误删未合入提交时。Keywords: git branch cleanup, git worktree remove, prune, stale branch, merged branch, gone upstream, squash-merged, patch-id, cherry-pick equivalence, orphaned worktree, dangling worktree, ignored build artifacts, reclaim disk space, repo hygiene."
+description: "Safely clean stale Git branches and worktrees with proof before deletion, rescue refs and per-worktree approval. Use for squash-merged, cherry-picked, gone upstream or dangling worktrees, ignored build artifacts, disk-space reclamation and repository handoff. 适用于清理本地分支、工作树、prunable 残留目录、.gitignore 隐藏产物、磁盘空间或防误删未合入提交；先只读扫描，再确认。"
 license: LicenseRef-MITNC-1.0 (see LICENSE)
+compatibility: OpenCode on macOS/Linux with Git and Bash; other skill hosts require manual configuration and verification
 ---
 
 # Git Cleanup
